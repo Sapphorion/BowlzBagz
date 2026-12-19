@@ -532,7 +532,7 @@ a { color: var(--orange-dark); }
 }
 
 /* --------------------------------------------------------------------------
-   Promo popup (currently disabled — see index.html)
+   Promo popup (switched on/off in index.html)
    -------------------------------------------------------------------------- */
 
 .popup-overlay {
