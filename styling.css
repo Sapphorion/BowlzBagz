@@ -555,7 +555,7 @@ a { color: var(--orange-dark); }
     background-color: var(--surface);
     padding: 28px;
     border-radius: var(--r-lg);
-    max-width: 480px;
+    max-width: 620px;
     width: 100%;
     box-shadow: var(--shadow-lg);
 }
